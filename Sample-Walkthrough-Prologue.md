@@ -4,7 +4,7 @@ Check Key on Floor
 
 Present Key To Sister 
 
-_Introduce Yourself to Sister’s Friends:  _
+# Introduce Yourself to Sister’s Friends:  
 
 Talk to George* 
 
@@ -24,7 +24,7 @@ Go to Garage
 
 Talk to Neil* 
 
-_Start Murder Mystery Game _
+# Start Murder Mystery Game
 
 Go to Living Room 
 
